@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configdrocess",
+        "uuid": 7611903,
+        "checksum": "vz3hy"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
